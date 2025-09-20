@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULADORA</title>
+    <link rel="stylesheet" th:href="@{/Inicio.css}">
+</head>
+<body>
+    <header id="header">CALCULADORA</header>
+    <div class="page">
+    <div class="container">
+      <section class="section">
+        <form action="#" th:action="@{/operar}" method="post">
+                <input type="number" name="numero1" placeholder="Número 1" step="any" required>
+                <input type="number" name="numero2" placeholder="Número 2" step="any" required>
+                <select name="operacion">
+                    <option value="suma">Suma</option>
+                    <option value="resta">Resta</option>
+                    <option value="multi">Multiplicación</option>
+                    <option value="div">División</option>
+                </select>
+                <button type="submit">Calcular</button>
+            </form>
+      </section>
+
+      <section class="section">
+
+        <form action="#" th:action="@{/Saludo}" method="get" class="mini-form">
+            <button type="submit" class="mini-btn">Saludar</button>
+        </form>
+        <form action="#" th:action="@{/Bailar}" method="get" class="mini-form">
+            <button type="submit" class="mini-btn">Bailar</button>
+        </form>
+
+        <h2 th:utext="${Mascota}"></h2>
+        <p th:utext="${Resultado}"></p>
+
+
+
+
+      </section>
+    </div>
+  </div>
+
+
+</body>
+</html>
